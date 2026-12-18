@@ -1,0 +1,19 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: brown;
+}
+
+img{
+    width: 100%;
+}
+
+p{
+    font-family: cursive;
+    font-size: larger;
+    font-weight: bolder;
+}
